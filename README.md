@@ -1,10 +1,10 @@
 𝙒𝙄𝙋      
 
-![image alt](https://github.com/user-attachments/assets/f295d416-c41b-48e6-a898-4dec363a8f55) 
+![image alt](https://github.com/user-attachments/assets/5b0d27e1-1b50-46c3-b416-724d64050171) 
                                            
                               
                                           
 <p align="center">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Twisteds-Twisteds-red?style=flat&label=42&labelColor=black&color=black">
+  <img alt="Static Badge" src="https://img.shields.io/badge/Tapes-Tapes-red?style=flat&label=5,757&labelColor=orange&color=black">
 
 </p>
