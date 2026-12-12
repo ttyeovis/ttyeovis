@@ -1,10 +1,9 @@
 𝙃𝙄𝘼𝙏𝙐𝙎    
 
-![image alt](https://github.com/user-attachments/assets/5b0d27e1-1b50-46c3-b416-724d64050171) 
+![image alt](https://github.com/user-attachments/assets/ff593964-11a6-4988-9c9a-22148c34052f) 
                                            
+![image alt](https://github.com/user-attachments/assets/6d0580bf-4be2-4eb1-9f6a-81fbcb9443b2) 
                               
-                                          
-<p align="center">
-  <img alt="Static Badge" src="https://img.shields.io/badge/Tapes-Tapes-red?style=flat&label=7,575&labelColor=orange&color=black">
 
-</p>
+
+keep your eyes open..                                        
